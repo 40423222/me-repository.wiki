@@ -3,7 +3,7 @@ Welcome to the me-repository music
 <a href="https://www.youtube.com/watch?v=cvaIgq5j2Q8">Nightcore -Angel With A Shotgun 戰爭天使</a>
 
 Get out your guns, battles begun,
-拿起你的槍，戰鬥開始了
+拿起你的槍，戰鬥開始了<br/>
 Are you a saint, or a sinner?
 你是個聖人，還是罪人?
 If loves a fight, than I shall die,
